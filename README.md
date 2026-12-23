@@ -1,8 +1,24 @@
-# ProxyVPN — Proxy Profile Switcher
+<div align="center">
 
-[![Chrome Extension](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)](#install-load-unpacked)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES2022-F7DF1E?logo=javascript&logoColor=black)](#how-it-works)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
+
+# 🌐 ProxyVPN
+
+### Chrome extension that switches proxy profiles like a VPN — HTTP/HTTPS/SOCKS4/5
+
+[![Language](https://img.shields.io/github/languages/top/arpitsingh404/proxyvpn?style=for-the-badge&color=6C4EF6)](https://github.com/arpitsingh404/proxyvpn)
+[![Stars](https://img.shields.io/github/stars/arpitsingh404/proxyvpn?style=for-the-badge&color=FF2D87&logo=github)](https://github.com/arpitsingh404/proxyvpn/stargazers)
+[![Last Commit](https://img.shields.io/github/last-commit/arpitsingh404/proxyvpn?style=for-the-badge&color=22D3EE)](https://github.com/arpitsingh404/proxyvpn/commits)
+[![License](https://img.shields.io/github/license/arpitsingh404/proxyvpn?style=for-the-badge&color=22C55E)](LICENSE)
+
+[![Website](https://img.shields.io/badge/Website-insafelabs.in-6C4EF6?style=flat-square&logo=googlechrome&logoColor=white)](https://insafelabs.in)
+[![Author](https://img.shields.io/badge/Author-Arpit%20Singh-0F172A?style=flat-square&logo=github)](https://github.com/arpitsingh404)
+
+</div>
+
+---
+
+## 📖 Overview
 
 A lightweight Chrome extension that turns Chrome's proxy settings into a simple
 on/off switch. Save named **HTTP / HTTPS / SOCKS4 / SOCKS5** proxies and toggle
@@ -164,3 +180,20 @@ MIT — see [LICENSE](LICENSE). © 2026 Arpit Singh.
 
 > **Authorized use only.** Use only with proxies and networks you are authorised
 > to use. You are responsible for complying with all applicable laws.
+
+---
+
+<div align="center">
+
+### Built by [Arpit Singh](https://github.com/arpitsingh404)
+
+Security researcher & local-first AI builder · Building [InSafeLabs](https://insafelabs.in)
+
+[![GitHub](https://img.shields.io/badge/GitHub-arpitsingh404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arpitsingh404)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arpit-singh-168a7b2a1)
+[![Email](https://img.shields.io/badge/Email-Proton-FF2D87?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:arpitsingh404@proton.me)
+[![Website](https://img.shields.io/badge/Website-insafelabs.in-6C4EF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://insafelabs.in)
+
+<sub>⭐ Star this repo if you find it useful · Keep the data local.</sub>
+
+</div>
