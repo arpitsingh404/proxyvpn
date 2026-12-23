@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://github.com/arpitsingh404.png?size=200" width="110" alt="Arpit Singh" />
-
 # 🌐 ProxyVPN
 
 ### Chrome extension that switches proxy profiles like a VPN — HTTP/HTTPS/SOCKS4/5
